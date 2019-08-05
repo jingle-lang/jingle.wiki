@@ -1,9 +1,13 @@
 Printing to console:
 
 ```
+# This prints 'Hello World'
 display: ("Hello World")
-# This uses data from the Person class.
-display: ("Hello! My name is "&Person.Name&" and I am"&Person.Age&"years old.)
+# This uses data from the Person class and prints 'Hello! My name is David and I am 20 years old.'
+display: ("Hello! My name is "&Person.Name&" and I am "&Person.Age&" years old.)
+# This prints 4.
+display: (2+2)
+display: (2*2)
 ```
 
 Comments:
