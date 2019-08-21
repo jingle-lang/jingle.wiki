@@ -9,5 +9,6 @@
   - [Floats](https://github.com/jingle-lang/jingle-lang/wiki/Floats)
   - [Strings](https://github.com/jingle-lang/jingle-lang/wiki/Strings)
   - [Chars](https://github.com/jingle-lang/jingle-lang/wiki/Chars)
-  - 
-  - [Variables](https://github.com/jingle-lang/jingle-lang/wiki/Variables)
+- [Variables](https://github.com/jingle-lang/jingle-lang/wiki/Variables)
+- [Lists](https://github.com/jingle-lang/jingle-lang/wiki/Lists)
+- [Functions](https://github.com/jingle-lang/jingle-lang/wiki/Functions)
