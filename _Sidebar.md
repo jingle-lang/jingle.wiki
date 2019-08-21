@@ -1,1 +1,13 @@
-heloo
+### Language Reference
+- [Jingle's Design & History](https://github.com/jingle-lang/jingle-lang/wiki/Information-about-Jingle's-Design-and-History)
+- [Jingle's Influences](https://github.com/jingle-lang/jingle-lang/wiki/Jingle-Influences)
+- [General Syntax Overview](https://github.com/jingle-lang/jingle-lang/wiki/Syntax-Overview)
+- Primitive Types
+  - [Nulls](https://github.com/jingle-lang/jingle-lang/wiki/Null)
+  - [Booleans](https://github.com/jingle-lang/jingle-lang/wiki/Booleans)
+  - [Integers](https://github.com/jingle-lang/jingle-lang/wiki/Integers)
+  - [Floats](https://github.com/jingle-lang/jingle-lang/wiki/Floats)
+  - [Strings](https://github.com/jingle-lang/jingle-lang/wiki/Strings)
+  - [Chars](https://github.com/jingle-lang/jingle-lang/wiki/Chars)
+  - 
+  - [Variables](https://github.com/jingle-lang/jingle-lang/wiki/Variables)
