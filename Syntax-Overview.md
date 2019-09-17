@@ -19,8 +19,13 @@ Comments:
 Variables:
 
 ```
+// Variables can be defined with a colon or an equals sign.
 var age: 20
 var name: "David"
+// This is a constant which means the value cannot be changed later on.
+const weight = 90
+// This is a local variable which means that is exists in a function, class, conditional or protocol only and can only be accessed from said interface.
+local var index = index++
 ```
 
 Classes:
