@@ -9,8 +9,9 @@ var age = "22"
 ```
 
 ## Constants
-Constants in Jingle are declared using the `const` keyword. They can also be declared using the `constant` keyword.
+Constants in Jingle are declared using the `con` keyword. They can also be declared using the `const` or `constant` keyword.
 ```
+con gravity = 800
 const pi = 3.1415927
 constant speed = 150
 ```
