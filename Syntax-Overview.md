@@ -2,12 +2,12 @@ Printing to console:
 
 ```
 // This prints 'Hello World'
-display: ("Hello World")
+echo("Hello World")
 // This uses data from the Person class and prints 'Hello! My name is David and I am 20 years old.'
-display: ("Hello! My name is "&Person.Name&" and I am "&Person.Age&" years old.)
+echo("Hello! My name is "&Person.Name&" and I am "&Person.Age&" years old.)
 // This prints 4.
-display: (2+2)
-display: (2*2)
+echo(2+2)
+echo(2*2)
 ```
 
 Comments:
@@ -48,9 +48,9 @@ Conditionals
 
 ```
 if Person.Age > 18:
-    display: ("This person is an adult!")
+    echo("This person is an adult!")
 else:
-    display: ("This person is not an adult.")
+    echo("This person is not an adult.")
 ```
 
 Functions
@@ -59,17 +59,17 @@ Functions
 // This is a function for squaring a number (multiplying it by itself) then displaying it.
 func square(x):
     x = (x*x)
-    display: (x)
+    echo(x)
 // This is a function for squaring a number and returning it, instead of displaying it.
 func square(x):
     x = (x*x)
-    return: (x)
+    echo(x)
     local result = x
-var result = square().result
+var result = square(result)
 ```
 
 Arrays
 
 ```
-array numbers = [1, 2, 3, 4, 5]
+arr numbers = [1, 2, 3, 4, 5]
 ```
