@@ -57,11 +57,11 @@ Functions
 
 ```
 // This is a function for squaring a number (multiplying it by itself) then displaying it.
-func square(x):
+fn square(x):
     x = (x*x)
     echo(x)
 // This is a function for squaring a number and returning it, instead of displaying it.
-func square(x):
+fn square(x):
     x = (x*x)
     echo(x)
     local result = x
